@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Left half - Gold -->
+  <path d="M256 32 L96 80 L96 240 Q96 360 256 480 L256 32 Z" fill="#C9A84C"/>
+
+  <!-- Right half - Gray -->
+  <path d="M256 32 L416 80 L416 240 Q416 360 256 480 L256 32 Z" fill="#4A4A4A"/>
+
+  <!-- White border -->
+  <path d="M256 32 L96 80 L96 240 Q96 360 256 480 Q416 360 416 240 L416 80 Z"
+        fill="none" stroke="#FFFFFF" stroke-width="16"/>
+
+  <!-- Inner white border -->
+  <path d="M256 60 L120 100 L120 240 Q120 345 256 450 Q392 345 392 240 L392 100 Z"
+        fill="none" stroke="#FFFFFF" stroke-width="12"/>
+
+  <!-- Scale base -->
+  <rect x="240" y="360" width="32" height="12" fill="#FFFFFF" rx="2"/>
+  <rect x="230" y="372" width="52" height="10" fill="#FFFFFF" rx="2"/>
+
+  <!-- Scale pole -->
+  <rect x="250" y="200" width="12" height="160" fill="#FFFFFF" rx="2"/>
+
+  <!-- Scale top circle -->
+  <circle cx="256" cy="200" r="10" fill="#FFFFFF"/>
+
+  <!-- Scale beam -->
+  <rect x="180" y="195" width="152" height="10" fill="#FFFFFF" rx="2"/>
+
+  <!-- Left pan strings -->
+  <line x1="206" y1="200" x2="206" y2="250" stroke="#FFFFFF" stroke-width="4"/>
+
+  <!-- Right pan strings -->
+  <line x1="306" y1="200" x2="306" y2="250" stroke="#FFFFFF" stroke-width="4"/>
+
+  <!-- Left pan -->
+  <path d="M206 250 L180 270 L232 270 Z" fill="#FFFFFF"/>
+  <ellipse cx="206" cy="270" rx="26" ry="8" fill="#FFFFFF"/>
+
+  <!-- Right pan -->
+  <path d="M306 250 L280 270 L332 270 Z" fill="#FFFFFF"/>
+  <ellipse cx="306" cy="270" rx="26" ry="8" fill="#FFFFFF"/>
+
+  <!-- Stars -->
+  <polygon points="206,120 210,132 223,132 212,140 216,152 206,144 196,152 200,140 189,132 202,132" fill="#FFFFFF"/>
+  <polygon points="256,100 260,112 273,112 262,120 266,132 256,124 246,132 250,120 239,112 252,112" fill="#FFFFFF"/>
+  <polygon points="306,120 310,132 323,132 312,140 316,152 306,144 296,152 300,140 289,132 302,132" fill="#FFFFFF"/>
+</svg>
