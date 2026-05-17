@@ -20,7 +20,6 @@
 *::before,
 *::after {
   box-sizing: border-box;
-
 }
 
 html {
@@ -73,7 +72,7 @@ body {
 }
 @media (max-width: 639px) {
   .section {
-    padding: 64px 0;
+    padding: 48px 0;
   }
 }
 

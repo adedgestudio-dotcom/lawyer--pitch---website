@@ -101,14 +101,14 @@ export default function Hero() {
           </div>
 
           {/* Stats */}
-          <div className="hero-a5 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-0">
+          <div className="hero-a5 grid grid-cols-2 sm:grid-cols-4 gap-8 sm:gap-6">
             {[
               { val: "15+", lbl: "Years Experience" },
               { val: "500+", lbl: "Cases Won" },
               { val: "4.9★", lbl: "Google Rating" },
               { val: "88+", lbl: "Reviews" },
             ].map((s, i) => (
-              <div key={i} className="stat-item">
+              <div key={i} className="stat-item text-center sm:text-left">
                 <div
                   className="font-display font-bold text-white"
                   style={{

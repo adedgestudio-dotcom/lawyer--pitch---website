@@ -37,9 +37,16 @@ export default function Contact() {
       className="section reveal"
       style={{ paddingTop: "64px" }}
     >
+      <style jsx>{`
+        @media (max-width: 639px) {
+          section {
+            padding-top: 48px !important;
+          }
+        }
+      `}</style>
       <div className="w-full max-w-[1280px] mx-auto px-6 sm:px-10 lg:px-18">
         {/* Heading Section - Full Width */}
-        <div className="mb-12 lg:mb-16">
+        <div className="mb-8 lg:mb-16">
           <Eyebrow className="mb-5">Reach us</Eyebrow>
           <SectionTitle className="mb-4">
             Get in <GoldText>Touch</GoldText>
@@ -55,7 +62,7 @@ export default function Contact() {
         </div>
 
         {/* Two Column Layout - Cards and Form */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 lg:gap-20 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-20 items-start">
           {/* Left - Contact Cards */}
           <div>
             {[

@@ -49,7 +49,7 @@ export default function Footer() {
             "linear-gradient(180deg, rgba(6,8,15,0.5) 0%, rgba(6,8,15,0.98) 100%)",
         }}
       >
-        <div className="container py-20">
+        <div className="container py-20 pb-12">
           {/* Main Footer Content */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 mb-16">
             {/* Brand - Takes more space */}
@@ -69,7 +69,7 @@ export default function Footer() {
                 property, NRI matters, attestation and corporate law. Madras
                 High Court Advocates with 15+ years of experience.
               </p>
-              <div className="flex gap-4">
+              <div className="flex flex-wrap gap-4">
                 <a
                   href={WA_URL}
                   target="_blank"
@@ -181,18 +181,18 @@ export default function Footer() {
 
           {/* Bottom Bar */}
           <div
-            className="pt-8 border-t"
+            className="pt-8 pb-4 border-t"
             style={{ borderColor: "rgba(255,255,255,0.08)" }}
           >
             <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-              <div className="flex flex-col md:flex-row items-center gap-4 text-center md:text-left">
+              <div className="flex flex-col items-center md:items-start gap-3 text-center md:text-left w-full md:w-auto">
                 <p
                   className="text-sm"
                   style={{ color: "rgba(255,255,255,0.4)" }}
                 >
                   © {new Date().getFullYear()} LegalPrime. All rights reserved.
                 </p>
-                <div className="flex items-center gap-4">
+                <div className="flex items-center gap-3">
                   <a
                     href="https://legalprime.in/"
                     className="text-sm transition-colors hover:text-white"
